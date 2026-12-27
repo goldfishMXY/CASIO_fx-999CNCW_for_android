@@ -25,9 +25,7 @@ python tools/build_apk.py
 
 ## 网页版
 
-```
 可见goldfishMXY.github.io
-
 
 ## 版权
 
