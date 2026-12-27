@@ -25,7 +25,9 @@ python tools/build_apk.py
 
 ## 网页版
 
-`app/dist-web/` 整个目录推到 GitHub Pages 即可（详见 `app/dist-web/README.md`）。
+```
+可见goldfishMXY.github.io
+
 
 ## 版权
 
